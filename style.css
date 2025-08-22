@@ -1,0 +1,11 @@
+#parent {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 50px;
+  row-gap: 100px;
+}
+
+#parent div {
+  width: 300px;
+  padding: 10px;
+}
